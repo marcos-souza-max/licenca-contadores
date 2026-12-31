@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://contadores.s4pag.com.br/sitemap.xml
